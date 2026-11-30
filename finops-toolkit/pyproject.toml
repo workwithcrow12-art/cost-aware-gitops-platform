@@ -7,6 +7,7 @@ name = "finops-toolkit"
 version = "1.0.0"
 description = "Weekly cloud cost reports and read-only waste estimates"
 readme = "README.md"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 classifiers = [
     "Programming Language :: Python :: 3",

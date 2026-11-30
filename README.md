@@ -3,13 +3,13 @@
 [![Release validation](https://github.com/workwithcrow12-art/cost-aware-gitops-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/workwithcrow12-art/cost-aware-gitops-platform/actions/workflows/ci.yml)
 [![Release: v1.0.0](https://img.shields.io/badge/release-v1.0.0-0969da)](.github/docs/releases/v1.0.0.md)
 [![FinOps: OpenCost + FOCUS 1.1](https://img.shields.io/badge/FinOps-OpenCost%20%2B%20FOCUS%201.1-6f42c1)](finops-toolkit/README.md)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 
 Reference DevOps and FinOps platform lab connecting **private AWS EKS infrastructure (Terraform)**, **digest-pinned GitOps delivery with canary analysis (Argo CD & Rollouts)**, **Kubernetes admission/network security (Kyverno)**, and **multi-source cloud cost & waste reporting (OpenCost, AWS CUR/Athena, FOCUS CSV, Cloud Custodian)** around Google's [Online Boutique](https://github.com/GoogleCloudPlatform/microservices-demo) microservices workload.
 
 **AWS EKS is the primary deployment path.** Optional Terraform roots support nonproduction GKE and AKS labs. Local unit suites, offline Terraform plans, policy gates, synthetic FinOps demos, and the Cloud Lab Readiness Kit run without cloud credentials; live cloud deployment, recovery timing, and measured cost savings require an authenticated lab run.
 
-[Architecture](.github/docs/architecture/overview.md) · [5-minute demo](.github/docs/demo.md) · [Verification & case study](.github/docs/case-study.md) · [Portfolio & design tradeoffs](.github/docs/portfolio.md) · [v1.0.0 release notes](.github/docs/releases/v1.0.0.md) · [GitHub Actions](https://github.com/workwithcrow12-art/cost-aware-gitops-platform/actions) · [MIT License](LICENSE) · [NOTICE](NOTICE)
+[Architecture](.github/docs/architecture/overview.md) · [5-minute demo](.github/docs/demo.md) · [Verification & case study](.github/docs/case-study.md) · [Portfolio & design tradeoffs](.github/docs/portfolio.md) · [v1.0.0 release notes](.github/docs/releases/v1.0.0.md) · [GitHub Actions](https://github.com/workwithcrow12-art/cost-aware-gitops-platform/actions) · [Apache License 2.0](LICENSE) · [NOTICE](NOTICE)
 
 ## Key engineering highlights
 
@@ -139,6 +139,6 @@ Athena provisioning, Kyverno `boutique-*` + `finops` policy tests, offline Terra
 
 ## License
 
-The original platform, delivery automation, FinOps tooling, and documentation in this project are available under the MIT License. Copyright (c) 2026 Dũng Nguyễn. [MIT License](LICENSE)
+The original platform, delivery automation, FinOps tooling, and documentation in this project are available under the Apache License, Version 2.0. Copyright 2026 Dũng Nguyễn. [Apache License 2.0](LICENSE)
 
-The application in `boutique-app` derives from [Google Online Boutique / microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) and retains its [Apache License 2.0](boutique-app/LICENSE) and source copyright notices. The MIT License does not replace those terms. Third-party libraries, images, and tools retain their own licenses.
+The application in `boutique-app` derives from [Google Online Boutique / microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) and retains its [Apache License 2.0](boutique-app/LICENSE) and source copyright notices. Third-party libraries, images, and tools retain their own licenses.
