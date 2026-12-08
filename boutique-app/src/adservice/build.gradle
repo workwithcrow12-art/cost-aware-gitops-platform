@@ -16,7 +16,7 @@ version = "0.1.0-SNAPSHOT"
 
 def grpcVersion = "1.84.0"
 def jacksonCoreVersion = "2.22.3"
-def jacksonDatabindVersion = "2.22.3"
+def jacksonDatabindVersion = "2.23.0"
 def protocVersion = "4.36.1"
 
 tasks.withType(JavaCompile) {
