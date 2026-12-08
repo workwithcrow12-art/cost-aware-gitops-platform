@@ -33,7 +33,7 @@ RUN dotnet publish cartservice.csproj \
     -o /cartservice
 
 # https://mcr.microsoft.com/product/dotnet/runtime-deps
-FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled@sha256:40eba5db69594d517c3a61e96bdacc2e3d6f8c99a44b52d55edee844d33518d0
+FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-noble-chiseled@sha256:94c2820a626d5a8876513635b853b2321eed41db1113aeb561b17abba8541ef6
 
 WORKDIR /app
 COPY --from=builder /cartservice .
